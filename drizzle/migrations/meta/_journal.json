@@ -1,0 +1,13 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1796221784533,
+      "tag": "0000_foundation_profiles_roles_audit",
+      "breakpoints": true
+    }
+  ]
+}
