@@ -55,7 +55,7 @@ export function homeFor(session: SessionContext): "/admin" | "/minha-conta" {
 }
 
 /** Maps auth errors to messages that never reveal whether an account exists. */
-export function authErrorMessage(error: { message?: string; status?: number } | null): string {
+export function authErrorMessage(error: { message?: string | undefined; status?: number | undefined } | null): string {
   if (!error) return "";
   const msg = (error.message ?? "").toLowerCase();
   if (error.status === 429 || msg.includes("rate limit") || msg.includes("too many")) {
